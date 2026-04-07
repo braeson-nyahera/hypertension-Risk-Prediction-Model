@@ -16,3 +16,11 @@ This project builds a machine learning model to predict hypertension (high blood
 ## What This Does
 
 The model learns patterns from blood pressure data to help predict whether someone is at risk of having hypertension. It uses both systolic (top number) and diastolic (bottom number) blood pressure readings as input.
+
+## API Deployment
+
+The trained model has been deployed as a REST API using FastAPI and Docker. You can check out the deployment code and learn how it was built here:
+
+📦 [Hypertension Risk Prediction API](https://github.com/braeson-nyahera/hypertension-risk-prediction-api)
+
+This API allows you to make predictions by sending blood pressure data to the model through HTTP requests.
